@@ -1,3 +1,4 @@
 Hello Git 
 This is my second line 
 This line will be pushed to GitHub 
+This line is only in test-feature 
